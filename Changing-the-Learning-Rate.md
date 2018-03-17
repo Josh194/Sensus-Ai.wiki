@@ -1,0 +1,1 @@
+To change the Neural Network's learning rate, enter a value in the text-box and press enter.
