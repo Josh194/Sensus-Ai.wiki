@@ -1,0 +1,3 @@
+If you would like to resume teaching a neural network at another time, you may want to save it. To save, click "Save" and select an XML file (Pause before doing so).
+
+Later, to load it, click "Load", and select the same XML file you saved it to. Your neural network architecture (Neuron and Bias Neuron setup) will be saved, as well as the connection values, your input file will not, so you will have to load it again.
