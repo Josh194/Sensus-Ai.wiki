@@ -6,4 +6,6 @@ Then press enter.
 
 Example: [2,3,1]
 
+This would result in the network taking 2 and 3 as inputs, and 1 as the expected output.
+
 You may want to pause the simulation before doing so, so that you can see the output.
