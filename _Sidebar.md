@@ -3,6 +3,7 @@
     * [Neural Network Architecture](https://github.com/Josh194/Ai/wiki/Formatting-Custom-Neural-Network-Architecture)
     * [Deleting a Connection](https://github.com/Josh194/Ai/wiki/Deleting-a-connection)
     * [Changing the Learning Rate](https://github.com/Josh194/Ai/wiki/Changing-the-Learning-Rate)
+    * [Changing the Activation Function](https://github.com/Josh194/Ai/wiki/Changing-the-Activation-Function)
   * Formatting
     * [Input](https://github.com/Josh194/Ai/wiki/Formating-Input)
   * Testing
