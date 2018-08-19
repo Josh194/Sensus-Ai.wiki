@@ -10,3 +10,4 @@
     * [Viewing Error](https://github.com/Josh194/Ai/wiki/Viewing-Error)
     * [View Outputs](https://github.com/Josh194/Ai/wiki/Viewing-Outputs)
   * [Saving/Loading](https://github.com/Josh194/Ai/wiki/Saving-and-loading-a-neural-network)
+  * [Viewing Neuron Info](https://github.com/Josh194/Ai/wiki/Viewing Neuron Info)
