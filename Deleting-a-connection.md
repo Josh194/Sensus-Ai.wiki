@@ -1,1 +1,1 @@
-To remove a connection, simply click on it.
+To remove a connection, right click on it.
